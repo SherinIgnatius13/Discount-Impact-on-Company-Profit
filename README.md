@@ -41,10 +41,15 @@ Dashboard development: Designed an interactive dashboard to present key metrics 
 Key Metrics:
 
 Total sales
+
 Total cost
+
 Total profit
+
 Profit margin
+
 Discount percentage
+
 Units sold
 
 Key Findings:
