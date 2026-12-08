@@ -1,5 +1,4 @@
 # Discount-Impact-on-Company-Profit
-# Discount Impact on Company Profit
 
 ## 1. Project Overview
 
