@@ -1,73 +1,59 @@
 # Discount-Impact-on-Company-Profit
-Project Overview:
+# Discount Impact on Company Profit
 
-This project explores how discount strategies affect sales performance and profitability. 
-Using Microsoft Excel, I analyzed sales data to examine the relationships between discount percentages, revenue, costs, and profit.
+## 1. Project Overview
 
-Objectives:
+This project focuses on analyzing the impact of discount strategies on company sales performance and profitability using Microsoft Excel. The analysis explores the relationship between discount percentages, sales revenue, costs and profit to understand how different discount levels influence overall business performance.
 
-Assess how discounts affect company profit.
+## 2. Project Objectives
 
-Compare sales performance across product categories and regions.
+- Analyze the relationship between discount percentages and company profitability.
+- Evaluate sales performance across different product categories and regions.
+- Identify discount levels associated with higher profitability.
+- Examine the impact of discounts on profit margins.
+- Present key business metrics through an interactive dashboard.
+- Generate meaningful insights to support business decision-making.
 
-Identify discount levels associated with stronger profitability.
+## 3. Tools and Technologies
 
-Explore the relationship between sales, costs, and profit margins.
+- **Software:** Microsoft Excel 2019
+- **AI Assistance:** ChatGPT
+- **Data Analysis:** Excel Formulas and Pivot Tables
+- **Data Visualization:** Pivot Charts
+- **Dashboard Interactivity:** Slicers and Timeline
 
-Tools and Technologies:
+## 4. Project Process
 
-Microsoft Excel
+1. **Data Understanding:** Examined the sales dataset and identified relevant business metrics and attributes.
+2. **Data Preparation:** Reviewed and organized the dataset to ensure consistency and accuracy.
+3. **Data Analysis:** Used Excel formulas and Pivot Tables to analyze sales, costs, discounts and profitability.
+4. **Data Visualization:** Developed Pivot Charts to represent sales and profit trends.
+5. **Dashboard Development:** Created an interactive dashboard incorporating KPI cards, slicers and timeline filters.
+6. **Insight Generation:** Evaluated discount performance and identified patterns influencing company profitability.
 
-PivotTables and PivotCharts
+## 5. Key Metrics Analyzed
 
-Slicers and Timeline
+- Total Sales
+- Total Cost
+- Total Profit
+- Profit Margin
+- Discount Percentage
+- Units Sold
 
-Excel formulas
+## 6. Key Findings
 
-Interactive dashboard
+- Moderate discount levels demonstrated better profitability compared to higher discount levels.
+- Higher discount percentages can reduce profit margins despite generating sales.
+- Discount strategies play an important role in overall business profitability.
+- Analyzing sales and profit together provides a better understanding of discount performance.
 
-Process:
+## 7. Project Deliverables
 
-Data understanding: Reviewed the dataset and identified relevant sales and profitability metrics.
+- Excel workbook containing the interactive dashboard.
+- Sales dataset used for analysis.
+- Dashboard screenshots.
+- Project documentation.
 
-Data cleaning: Checked and organized the data for consistency and accuracy.
+## 8. Conclusion
 
-Data analysis: Analyzed sales, costs, discounts, and profit using Excel formulas and PivotTables.
-
-Data visualization: Built charts and interactive elements to explore business performance.
-
-Dashboard development: Designed an interactive dashboard to present key metrics and insights.
-
-Key Metrics:
-
-Total sales
-
-Total cost
-
-Total profit
-
-Profit margin
-
-Discount percentage
-
-Units sold
-
-Key Findings:
-
-Discount strategies can meaningfully affect company profitability.
-
-Moderate discount levels showed stronger profitability than higher discount levels.
-
-Higher discounts may increase sales activity while reducing overall profit margins.
-
-Project Files:
-
-Excel dashboard
-
-Dataset
-
-Dashboard screenshot
-
-Conclusion:
-
-This project strengthened my understanding of how discount strategies influence business profitability. It also demonstrated how Excel can transform raw sales data into useful insights to support business decision-making.
+This project demonstrates the use of Microsoft Excel for business data analysis and visualization. By examining the relationship between discount strategies and profitability, the analysis provides insights into sales performance and helps understand the importance of effective discount management in business decision-making.
